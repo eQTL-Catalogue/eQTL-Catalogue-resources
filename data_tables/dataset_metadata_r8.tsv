@@ -835,6 +835,11 @@ QTS000042	QTD000755	Kim-Hellmuth_2017	monocyte_LPS_6h	CL_0002057	monocyte	LPS_6h
 QTS000042	QTD000756	Kim-Hellmuth_2017	monocyte_LPS_90min	CL_0002057	monocyte	LPS_90min	96	microarray	28814792	bulk
 QTS000042	QTD000757	Kim-Hellmuth_2017	monocyte_MDP_6h	CL_0002057	monocyte	MDP_6h	96	microarray	28814792	bulk
 QTS000042	QTD000758	Kim-Hellmuth_2017	monocyte_MDP_90min	CL_0002057	monocyte	MDP_90min	96	microarray	28814792	bulk
+QTS000043	QTD000759	Perez-Alcantara_2026	microglia_IFN_nonProlif	CL_0000129	microglia	IFN	211	ge	43045849	single-cell	reprocessed
+QTS000043	QTD000760	Perez-Alcantara_2026	microglia_LPS_Prolif	CL_0000129	microglia	LPS	131	ge	43045849	single-cell	reprocessed
+QTS000043	QTD000761	Perez-Alcantara_2026	microglia_LPS_nonProlif	CL_0000129	microglia	LPS	207	ge	43045849	single-cell	reprocessed
+QTS000043	QTD000762	Perez-Alcantara_2026	microglia_untreated_Prolif	CL_0000129	microglia	untreated	149	ge	43045849	single-cell	reprocessed
+QTS000043	QTD000763	Perez-Alcantara_2026	microglia_untreated_nonProlif	CL_0000129	microglia	untreated	208	ge	43045849	single-cell	reprocessed
 QTS000044	QTD000764	MAGE	LCL	EFO_0005292	LCL	naive	675	ge	39020179	bulk
 QTS000044	QTD000765	MAGE	LCL	EFO_0005292	LCL	naive	675	exon	39020179	bulk
 QTS000044	QTD000766	MAGE	LCL	EFO_0005292	LCL	naive	675	tx	39020179	bulk

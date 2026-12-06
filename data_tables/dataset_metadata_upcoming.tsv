@@ -1,9 +1,4 @@
 study_id	dataset_id	study_label	sample_group	tissue_id	tissue_label	condition_label	sample_size	quant_method	pmid	study_type	ingest_type
-QTS000043	QTD000759	neuroinflammation	microglia_IFN_nonProlif	CL_0000129	microglia	IFN	211	ge	NA	single-cell	reprocessed
-QTS000043	QTD000760	neuroinflammation	microglia_LPS_Prolif	CL_0000129	microglia	LPS	131	ge	NA	single-cell	reprocessed
-QTS000043	QTD000761	neuroinflammation	microglia_LPS_nonProlif	CL_0000129	microglia	LPS	207	ge	NA	single-cell	reprocessed
-QTS000043	QTD000762	neuroinflammation	microglia_untreated_Prolif	CL_0000129	microglia	untreated	149	ge	NA	single-cell	reprocessed
-QTS000043	QTD000763	neuroinflammation	microglia_untreated_nonProlif	CL_0000129	microglia	untreated	208	ge	NA	single-cell	reprocessed
 QTS000064	QTD001283	TenK10K_phase1	ASDC	CL_0000451	dendritic cell	naive	751	ge	42951973	single-cell	ingested
 QTS000064	QTD001284	TenK10K_phase1	B_intermediate	CL_0000236	B cell	naive	1918	ge	42951973	single-cell	ingested
 QTS000064	QTD001285	TenK10K_phase1	B_memory	CL_0000787	memory B cell	naive	1921	ge	42951973	single-cell	ingested
