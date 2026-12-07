@@ -1,6 +1,6 @@
 # Column names of the nominal eQTL summary statistics files (*.all.parquet and *.cc.parquet)
 
-There are two types of nominal summary statistics files with the same columns: *.all.parquet contains all tested variant–molecular trait pairs and *.cc.parquet is a filtered version of *.all.parquet that contains summary statistics only for the molecular traits that had at least one credible set from fine mapping (see below). Molecular traits without any significant association signal in the region are excluded.
+There are two types of nominal summary statistics files with the same columns: *.all.parquet contains all tested variant–molecular trait pairs and *.cc.parquet is a filtered version of *.all.parquet that contains summary statistics only for the molecular traits that had at least one credible set from fine mapping (see below). Molecular traits without any significant association signal in the region are excluded. *.all.parquet files are only available for datasets with the ge, microarray and aptamer quantification methods; datasets with other quantification methods (exon, tx, txrev, leafcutter, majiq) only have *.cc.parquet files.
 
 * **molecular_trait_id** - ID of the molecular trait used for QTL mapping. Depending on the quantification method used, this can be either a gene id, exon id, transcript id or a txrevise promoter, splicing or 3'end event id. Examples: ENST00000356937, ENSG00000008128.
 * **chromosome** - GRCh38 chromosome name of the variant (e.g. 1,2,3 ...,X).
