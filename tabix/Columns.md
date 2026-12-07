@@ -1,32 +1,34 @@
-# Column names of the nominal eQTL summary statistics files (*.all.tsv.gz)
+# Column names of the nominal eQTL summary statistics files (*.all.parquet and *.cc.parquet)
 
-* **variant** - The variant ID (chromosome_position_ref_alt) e.g. chr19_226776_C_T. Based on GRCh38 coordinates and reference genome. The chromosome, position, ref and alt values should exactly match same fields in the summary statistics file, with 'chr' prefix added to the chromosome number. 
-* **r2** - Optional imputation quality score from the imputation software, can be replaced with NA if not available.
-* **pvalue** - Nominal p-value of association between the variant and the molecular trait.
-* **molecular_trait_object_id** - For phenotypes with multiple correlated alternatives (multiple alternative transcripts or exons within a gene, multple alternative promoters in txrevise, multiple alternative intons in Leafcutter), this defines the level at which the phenotypes were aggregated. Permutation p-values are calculated accross this set of alternatives.  
-* **molecular_trait_id** - ID of the molecular trait used for QTL mapping. Depending on the quantification method used, this can be either a gene id, exon id, transcript id or a txrevise promoter, splicing or 3'end event id. Examples: ENST00000356937, ENSG00000008128.  
-* **maf** - Minor allele frequency within a QTL mapping context (e.g. cell type or tissues within a study).
-* **gene_id** - Ensembl gene ID of the molecular trait. 
-* **median_tpm** - Median transcripts per million (TPM) expression value of the gene. Can be replaced with NA if not availble (e.g. in microarray  studies).
-* **beta** - Regression coefficient from the linear model.
-* **se** - Standard error of the beta.
-* **an** - Total number of alleles. For autosomal variants, this is usually two times the sample size. Conversly, for autosomal variants, sample size is equal to an/2.
-* **ac** - Count of the alternative allele. 
-* **ma_samples** - Number of samples carrying at least one copy of the minor allele.
+There are two types of nominal summary statistics files with the same columns: *.all.parquet contains all tested variant–molecular trait pairs and *.cc.parquet is a filtered version of *.all.parquet that contains summary statistics only for the molecular traits that had at least one credible set from fine mapping (see below). Molecular traits without any significant association signal in the region are excluded.
+
+* **molecular_trait_id** - ID of the molecular trait used for QTL mapping. Depending on the quantification method used, this can be either a gene id, exon id, transcript id or a txrevise promoter, splicing or 3'end event id. Examples: ENST00000356937, ENSG00000008128.
 * **chromosome** - GRCh38 chromosome name of the variant (e.g. 1,2,3 ...,X).
 * **position** - GRCh38 position of the variant.
 * **ref** - GRCh38 reference allele.
 * **alt** - GRCh38 alternative allele (also the effect allele).
+* **variant** - The variant ID (chromosome_position_ref_alt) e.g. chr19_226776_C_T. Based on GRCh38 coordinates and reference genome. The chromosome, position, ref and alt values should exactly match the same fields in the summary statistics file, with 'chr' prefix added to the chromosome number.
+* **ma_samples** - Number of samples carrying at least one copy of the minor allele.
+* **maf** - Minor allele frequency within a QTL mapping context (e.g. cell type or tissues within a study). Calculated from imputed genotype dosages, whereas ac and an are based on rounded (discrete) genotypes, so maf can differ from the allele frequency implied by ac and an. On chromosome X, maf is calculated as if all samples were diploid (out of two times the sample size), whereas an counts a single allele for each male.
+* **pvalue** - Nominal p-value of association between the variant and the molecular trait.
+* **beta** - Regression coefficient from the linear model.
+* **se** - Standard error of the beta.
 * **type** - Type of the genetic variant; SNP, INDEL or OTHER.
-* **rsid** - The dbSNP v151 rsid of the variant. If the same variant has multiple rsids then these should be split over multiple rows so that all of the other values are duplicated.
+* **ac** - Count of the alternative allele, based on rounded (discrete) genotypes.
+* **an** - Total number of alleles, based on rounded (discrete) genotypes. For autosomal variants, this is usually two times the sample size. Conversely, for autosomal variants, sample size is equal to an/2. On chromosome X, males carry a single allele, so an is lower than two times the sample size (e.g. 127 instead of 168 in a study of 84 individuals).
+* **r2** - Optional imputation quality score from the imputation software, can be replaced with NA if not available. In most datasets, only variants with r2 > 0.4 are included. Stored as a string.
+* **molecular_trait_object_id** - For phenotypes with multiple correlated alternatives (multiple alternative transcripts or exons within a gene, multiple alternative promoters in txrevise, multiple alternative introns in Leafcutter), this defines the level at which the phenotypes were aggregated. Permutation p-values are calculated across this set of alternatives.
+* **gene_id** - Ensembl gene ID of the molecular trait.
+* **median_tpm** - Median transcripts per million (TPM) expression value of the gene. Can be replaced with NA if not available (e.g. in microarray studies).
+* **rsid** - The dbSNP v151 rsid of the variant. Can be NA if the variant has no rsid. If the same variant has multiple rsids then these are split over multiple rows so that all of the other values are duplicated.
 
-# Column names of the permutation p-value files (*.permuted.tsv.gz)
+# Column names of the permutation p-value files (*.permuted.parquet)
 
-* **molecular_trait_object_id** - For phenotypes with multiple correlated alternatives (multiple alternative transcripts or exons within a gene, multple alternative promoters in txrevise, multiple alternative intons in Leafcutter), this defines the level at which the phenotypes were aggregated. Permutation p-values are calculated accross this set of alternatives.
+* **molecular_trait_object_id** - For phenotypes with multiple correlated alternatives (multiple alternative transcripts or exons within a gene, multiple alternative promoters in txrevise, multiple alternative introns in Leafcutter), this defines the level at which the phenotypes were aggregated. Permutation p-values are calculated across this set of alternatives.
 * **molecular_trait_id** - ID of the molecular trait used for QTL mapping. Depending on the quantification method used, this can be either a gene id, exon id, transcript id or a txrevise promoter, splicing or 3'end event id. Examples: ENST00000356937, ENSG00000008128. 
-* **n_traits** - The number of molecular traits over which permutation p-values were calculated (e.g. the number of transcripts per gene). Note that the permutations are performed accross all molecular traits within the same molecular trait object (e.g. all transcripts of a gene) and the results are reported for the most significant variant and molecular trait pair. 
-* **n_variants** - number of genetic variants tested within the cis region of the molecular trait.
-* **variant** - The variant ID (chromosome_position_ref_alt) e.g. chr19_226776_C_T. Based on GRCh38 coordinates and reference genome. The chromosome, position, ref and alt values should exactly match same fields in the summary statistics file, with 'chr' prefix added to the chromosome number.
+* **n_traits** - The number of molecular traits over which permutation p-values were calculated (e.g. the number of transcripts per gene). Note that the permutations are performed across all molecular traits within the same molecular trait object (e.g. all transcripts of a gene) and the results are reported for the most significant variant and molecular trait pair. 
+* **n_variants** - Number of genetic variants tested within the cis region of the molecular trait.
+* **variant** - The variant ID (chromosome_position_ref_alt) e.g. chr19_226776_C_T. Based on GRCh38 coordinates and reference genome. The chromosome, position, ref and alt values should exactly match the same fields in the summary statistics file, with 'chr' prefix added to the chromosome number.
 * **chromosome** - GRCh38 chromosome name of the variant (e.g. 1,2,3 ...,X).
 * **position** - GRCh38 position of the variant.
 * **pvalue** - Nominal p-value of association between the variant and the molecular trait.
@@ -43,15 +45,15 @@ Each row corresponds to one variant within one credible set. As in the nominal s
 * **position** - GRCh38 position of the variant.
 * **ref** - GRCh38 reference allele.
 * **alt** - GRCh38 alternative allele (also the effect allele).
-* **variant** - The variant ID (chromosome_position_ref_alt) e.g. chr19_226776_C_T. Based on GRCh38 coordinates and reference genome. The chromosome, position, ref and alt values should exactly match same fields in the summary statistics file, with 'chr' prefix added to the chromosome number.
+* **variant** - The variant ID (chromosome_position_ref_alt) e.g. chr19_226776_C_T. Based on GRCh38 coordinates and reference genome. The chromosome, position, ref and alt values should exactly match the same fields in the summary statistics file, with 'chr' prefix added to the chromosome number.
 * **ma_samples** - Number of samples carrying at least one copy of the minor allele.
-* **maf** - Minor allele frequency within a QTL mapping context (e.g. cell type or tissues within a study).
+* **maf** - Minor allele frequency within a QTL mapping context (e.g. cell type or tissues within a study). Calculated from imputed genotype dosages, whereas ac is based on rounded (discrete) genotypes, so maf can differ from the allele frequency implied by ac. On chromosome X, maf is calculated as if all samples were diploid (out of two times the sample size).
 * **pvalue** - Nominal p-value of association between the variant and the molecular trait.
 * **beta** - Regression coefficient from the linear model.
 * **se** - Standard error of the beta.
 * **type** - Type of the genetic variant; SNP, INDEL or OTHER.
-* **ac** - Count of the alternative allele.
-* **r2** - Optional imputation quality score from the imputation software, can be replaced with NA if not available. Stored as a string.
+* **ac** - Count of the alternative allele, based on rounded (discrete) genotypes.
+* **r2** - Optional imputation quality score from the imputation software, can be replaced with NA if not available. In most datasets, only variants with r2 > 0.4 are included. Stored as a string.
 * **molecular_trait_object_id** - For phenotypes with multiple correlated alternatives (multiple alternative transcripts or exons within a gene, multiple alternative promoters in txrevise, multiple alternative introns in Leafcutter), this defines the level at which the phenotypes were aggregated.
 * **gene_id** - Ensembl gene ID of the molecular trait.
 * **median_tpm** - Median transcripts per million (TPM) expression value of the gene. Can be replaced with NA if not available (e.g. in microarray studies).
