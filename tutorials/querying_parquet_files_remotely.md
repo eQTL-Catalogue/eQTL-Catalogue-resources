@@ -20,7 +20,7 @@ Files are organised by study ID and dataset ID:
 | SuSiE credible sets | `http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/r8/susie/{study_id}/{dataset_id}/{dataset_id}.credible_sets.parquet` |
 | SuSiE log Bayes factors | `http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/r8/susie/{study_id}/{dataset_id}/{dataset_id}.lbf_variable.parquet` |
 
-The study ID for each dataset is in the `study_id` column of the dataset metadata table (`dataset_metadata_r8.tsv`). For example, QTD000414 belongs to study QTS000024.
+The study ID for each dataset is in the `study_id` column of the dataset metadata table ([dataset_metadata_r8.tsv](https://github.com/eQTL-Catalogue/eQTL-Catalogue-resources/blob/master/data_tables/dataset_metadata_r8.tsv)). For example, QTD000414 belongs to study QTS000024.
 
 `*.all.parquet` files are only available for datasets with the `ge`, `microarray` and `aptamer` quantification methods. For other quantification methods, use `*.cc.parquet`, which contains the same columns for the molecular traits that had at least one credible set.
 
