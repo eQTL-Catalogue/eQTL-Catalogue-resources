@@ -5,6 +5,7 @@ This repository contains various resources related to the [eQTL Catalogue](https
  * [Using tabix in R to fetch summary statistics and perform colocalisation](http://htmlpreview.github.io/?https://github.com/kauralasoo/eQTL-Catalogue-resources/blob/master/tutorials/tabix_use_case.html)
  * [Performing end-to-end molecular QTLs analysis with the eQTL Catalogue workflows](tutorials/workflow_execution.md)
  * [Choosing the number of molecular trait PCs as covariates in QTL mapping](tutorials/choosing_n_pheno_pcs.txt)
+ * [Querying eQTL Catalogue parquet files without downloading them (with DuckDB)](tutorials/querying_parquet_files_remotely.md)
 
 ## Data tables
  * [Metadata for tabix-indexed summary statistics files.](https://github.com/eQTL-Catalogue/eQTL-Catalogue-resources/blob/master/tabix/tabix_ftp_paths.tsv)
