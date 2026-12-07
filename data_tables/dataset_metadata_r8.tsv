@@ -378,55 +378,55 @@ QTS000015	QTD000357	GTEx_v10	blood	UBERON_0000178	blood	naive	800	exon	32913098	
 QTS000015	QTD000358	GTEx_v10	blood	UBERON_0000178	blood	naive	800	tx	32913098	bulk
 QTS000015	QTD000359	GTEx_v10	blood	UBERON_0000178	blood	naive	800	txrev	32913098	bulk
 QTS000015	QTD000360	GTEx_v10	blood	UBERON_0000178	blood	naive	800	leafcutter	32913098	bulk
-QTS000015	QTD000951	GTEx_v10	adipose_subcutaneous	UBERON_0001013	adipose	naive	711	majiq	32913098	bulk
-QTS000015	QTD000952	GTEx_v10	adipose_visceral	UBERON_0010414	adipose (visceral)	naive	584	majiq	32913098	bulk
-QTS000015	QTD000953	GTEx_v10	adrenal_gland	UBERON_0002369	adrenal gland	naive	295	majiq	32913098	bulk
-QTS000015	QTD000954	GTEx_v10	artery_aorta	UBERON_0001496	artery (aorta)	naive	472	majiq	32913098	bulk
-QTS000015	QTD000955	GTEx_v10	artery_coronary	UBERON_0001621	artery (coronary)	naive	268	majiq	32913098	bulk
-QTS000015	QTD000956	GTEx_v10	artery_tibial	UBERON_0007610	artery (tibial)	naive	689	majiq	32913098	bulk
+QTS000015	QTD000951	GTEx_v10	adipose_subcutaneous	UBERON_0001013	adipose	naive	695	majiq	32913098	bulk
+QTS000015	QTD000952	GTEx_v10	adipose_visceral	UBERON_0010414	adipose (visceral)	naive	571	majiq	32913098	bulk
+QTS000015	QTD000953	GTEx_v10	adrenal_gland	UBERON_0002369	adrenal gland	naive	289	majiq	32913098	bulk
+QTS000015	QTD000954	GTEx_v10	artery_aorta	UBERON_0001496	artery (aorta)	naive	461	majiq	32913098	bulk
+QTS000015	QTD000955	GTEx_v10	artery_coronary	UBERON_0001621	artery (coronary)	naive	261	majiq	32913098	bulk
+QTS000015	QTD000956	GTEx_v10	artery_tibial	UBERON_0007610	artery (tibial)	naive	674	majiq	32913098	bulk
 QTS000015	QTD000957	GTEx_v10	brain_amygdala	UBERON_0001876	brain (amygdala)	naive	180	majiq	32913098	bulk
-QTS000015	QTD000958	GTEx_v10	brain_anterior_cingulate_cortex	UBERON_0009835	brain (anterior cingulate cortex)	naive	233	majiq	32913098	bulk
-QTS000015	QTD000959	GTEx_v10	brain_caudate	UBERON_0001873	brain (caudate)	naive	298	majiq	32913098	bulk
-QTS000015	QTD000960	GTEx_v10	brain_cerebellar_hemisphere	UBERON_0002037	brain (cerebellum)	naive	276	majiq	32913098	bulk
-QTS000015	QTD000961	GTEx_v10	brain_cerebellum	UBERON_0002037	brain (cerebellum)	naive	263	majiq	32913098	bulk
-QTS000015	QTD000962	GTEx_v10	brain_cortex	UBERON_0001870	brain (cortex)	naive	268	majiq	32913098	bulk
-QTS000015	QTD000963	GTEx_v10	brain_frontal_cortex	UBERON_0009834	brain (DLPFC)	naive	268	majiq	32913098	bulk
-QTS000015	QTD000964	GTEx_v10	brain_hippocampus	UBERON_0001954	brain (hippocampus)	naive	254	majiq	32913098	bulk
-QTS000015	QTD000965	GTEx_v10	brain_hypothalamus	UBERON_0001898	brain (hypothalamus)	naive	256	majiq	32913098	bulk
-QTS000015	QTD000966	GTEx_v10	brain_nucleus_accumbens	UBERON_0001882	brain (nucleus accumbens)	naive	284	majiq	32913098	bulk
-QTS000015	QTD000967	GTEx_v10	brain_putamen	UBERON_0001874	brain (putamen)	naive	253	majiq	32913098	bulk
-QTS000015	QTD000968	GTEx_v10	brain_spinal_cord	UBERON_0006469	brain (spinal cord)	naive	203	majiq	32913098	bulk
+QTS000015	QTD000958	GTEx_v10	brain_anterior_cingulate_cortex	UBERON_0009835	brain (anterior cingulate cortex)	naive	232	majiq	32913098	bulk
+QTS000015	QTD000959	GTEx_v10	brain_caudate	UBERON_0001873	brain (caudate)	naive	297	majiq	32913098	bulk
+QTS000015	QTD000960	GTEx_v10	brain_cerebellar_hemisphere	UBERON_0002037	brain (cerebellum)	naive	272	majiq	32913098	bulk
+QTS000015	QTD000961	GTEx_v10	brain_cerebellum	UBERON_0002037	brain (cerebellum)	naive	261	majiq	32913098	bulk
+QTS000015	QTD000962	GTEx_v10	brain_cortex	UBERON_0001870	brain (cortex)	naive	261	majiq	32913098	bulk
+QTS000015	QTD000963	GTEx_v10	brain_frontal_cortex	UBERON_0009834	brain (DLPFC)	naive	266	majiq	32913098	bulk
+QTS000015	QTD000964	GTEx_v10	brain_hippocampus	UBERON_0001954	brain (hippocampus)	naive	253	majiq	32913098	bulk
+QTS000015	QTD000965	GTEx_v10	brain_hypothalamus	UBERON_0001898	brain (hypothalamus)	naive	254	majiq	32913098	bulk
+QTS000015	QTD000966	GTEx_v10	brain_nucleus_accumbens	UBERON_0001882	brain (nucleus accumbens)	naive	283	majiq	32913098	bulk
+QTS000015	QTD000967	GTEx_v10	brain_putamen	UBERON_0001874	brain (putamen)	naive	249	majiq	32913098	bulk
+QTS000015	QTD000968	GTEx_v10	brain_spinal_cord	UBERON_0006469	brain (spinal cord)	naive	201	majiq	32913098	bulk
 QTS000015	QTD000969	GTEx_v10	brain_substantia_nigra	UBERON_0002038	brain (substantia nigra)	naive	183	majiq	32913098	bulk
-QTS000015	QTD000970	GTEx_v10	breast	UBERON_0008367	breast	naive	511	majiq	32913098	bulk
-QTS000015	QTD000971	GTEx_v10	fibroblast	CL_0000057	fibroblast	naive	649	majiq	32913098	bulk
-QTS000015	QTD000972	GTEx_v10	LCL	EFO_0005292	LCL	naive	326	majiq	32913098	bulk
-QTS000015	QTD000973	GTEx_v10	colon_sigmoid	UBERON_0001159	sigmoid colon	naive	418	majiq	32913098	bulk
-QTS000015	QTD000974	GTEx_v10	colon_transverse	UBERON_0001157	transverse colon	naive	477	majiq	32913098	bulk
-QTS000015	QTD000975	GTEx_v10	esophagus_gej	UBERON_0004550	esophagus (gej)	naive	403	majiq	32913098	bulk
-QTS000015	QTD000976	GTEx_v10	esophagus_mucosa	UBERON_0006920	esophagus (mucosa)	naive	614	majiq	32913098	bulk
-QTS000015	QTD000977	GTEx_v10	esophagus_muscularis	UBERON_0004648	esophagus (muscularis)	naive	561	majiq	32913098	bulk
-QTS000015	QTD000978	GTEx_v10	heart_atrial_appendage	UBERON_0006631	heart (atrial appendage)	naive	459	majiq	32913098	bulk
-QTS000015	QTD000979	GTEx_v10	heart_left_ventricle	UBERON_0006566	heart (left ventricle)	naive	449	majiq	32913098	bulk
-QTS000015	QTD000980	GTEx_v10	kidney_cortex	UBERON_0001225	kidney (cortex)	naive	103	majiq	32913098	bulk
-QTS000015	QTD000981	GTEx_v10	liver	UBERON_0001114	liver	naive	261	majiq	32913098	bulk
-QTS000015	QTD000982	GTEx_v10	lung	UBERON_0008952	lung	naive	601	majiq	32913098	bulk
-QTS000015	QTD000983	GTEx_v10	minor_salivary_gland	UBERON_0006330	minor salivary gland	naive	180	majiq	32913098	bulk
-QTS000015	QTD000984	GTEx_v10	muscle	UBERON_0001134	muscle	naive	816	majiq	32913098	bulk
-QTS000015	QTD000985	GTEx_v10	nerve_tibial	UBERON_0001323	tibial nerve	naive	667	majiq	32913098	bulk
-QTS000015	QTD000986	GTEx_v10	ovary	UBERON_0000992	ovary	naive	191	majiq	32913098	bulk
-QTS000015	QTD000987	GTEx_v10	pancreas	UBERON_0001150	pancreas	naive	362	majiq	32913098	bulk
-QTS000015	QTD000988	GTEx_v10	pituitary	UBERON_0000007	pituitary	naive	311	majiq	32913098	bulk
-QTS000015	QTD000989	GTEx_v10	prostate	UBERON_0002367	prostate	naive	281	majiq	32913098	bulk
-QTS000015	QTD000990	GTEx_v10	skin_not_sun_exposed	UBERON_0036149	skin (suprapubic)	naive	649	majiq	32913098	bulk
-QTS000015	QTD000991	GTEx_v10	skin_sun_exposed	UBERON_0002097	skin	naive	751	majiq	32913098	bulk
-QTS000015	QTD000992	GTEx_v10	small_intestine	UBERON_0001211	small intestine	naive	206	majiq	32913098	bulk
-QTS000015	QTD000993	GTEx_v10	spleen	UBERON_0002106	spleen	naive	277	majiq	32913098	bulk
-QTS000015	QTD000994	GTEx_v10	stomach	UBERON_0000945	stomach	naive	406	majiq	32913098	bulk
-QTS000015	QTD000995	GTEx_v10	testis	UBERON_0000473	testis	naive	413	majiq	32913098	bulk
-QTS000015	QTD000996	GTEx_v10	thyroid	UBERON_0002046	thyroid	naive	681	majiq	32913098	bulk
-QTS000015	QTD000997	GTEx_v10	uterus	UBERON_0000995	uterus	naive	152	majiq	32913098	bulk
-QTS000015	QTD000998	GTEx_v10	vagina	UBERON_0000996	vagina	naive	170	majiq	32913098	bulk
-QTS000015	QTD000999	GTEx_v10	blood	UBERON_0000178	blood	naive	800	majiq	32913098	bulk
+QTS000015	QTD000970	GTEx_v10	breast	UBERON_0008367	breast	naive	504	majiq	32913098	bulk
+QTS000015	QTD000971	GTEx_v10	fibroblast	CL_0000057	fibroblast	naive	642	majiq	32913098	bulk
+QTS000015	QTD000972	GTEx_v10	LCL	EFO_0005292	LCL	naive	325	majiq	32913098	bulk
+QTS000015	QTD000973	GTEx_v10	colon_sigmoid	UBERON_0001159	sigmoid colon	naive	410	majiq	32913098	bulk
+QTS000015	QTD000974	GTEx_v10	colon_transverse	UBERON_0001157	transverse colon	naive	465	majiq	32913098	bulk
+QTS000015	QTD000975	GTEx_v10	esophagus_gej	UBERON_0004550	esophagus (gej)	naive	394	majiq	32913098	bulk
+QTS000015	QTD000976	GTEx_v10	esophagus_mucosa	UBERON_0006920	esophagus (mucosa)	naive	596	majiq	32913098	bulk
+QTS000015	QTD000977	GTEx_v10	esophagus_muscularis	UBERON_0004648	esophagus (muscularis)	naive	544	majiq	32913098	bulk
+QTS000015	QTD000978	GTEx_v10	heart_atrial_appendage	UBERON_0006631	heart (atrial appendage)	naive	451	majiq	32913098	bulk
+QTS000015	QTD000979	GTEx_v10	heart_left_ventricle	UBERON_0006566	heart (left ventricle)	naive	438	majiq	32913098	bulk
+QTS000015	QTD000980	GTEx_v10	kidney_cortex	UBERON_0001225	kidney (cortex)	naive	102	majiq	32913098	bulk
+QTS000015	QTD000981	GTEx_v10	liver	UBERON_0001114	liver	naive	256	majiq	32913098	bulk
+QTS000015	QTD000982	GTEx_v10	lung	UBERON_0008952	lung	naive	577	majiq	32913098	bulk
+QTS000015	QTD000983	GTEx_v10	minor_salivary_gland	UBERON_0006330	minor salivary gland	naive	177	majiq	32913098	bulk
+QTS000015	QTD000984	GTEx_v10	muscle	UBERON_0001134	muscle	naive	795	majiq	32913098	bulk
+QTS000015	QTD000985	GTEx_v10	nerve_tibial	UBERON_0001323	tibial nerve	naive	651	majiq	32913098	bulk
+QTS000015	QTD000986	GTEx_v10	ovary	UBERON_0000992	ovary	naive	187	majiq	32913098	bulk
+QTS000015	QTD000987	GTEx_v10	pancreas	UBERON_0001150	pancreas	naive	355	majiq	32913098	bulk
+QTS000015	QTD000988	GTEx_v10	pituitary	UBERON_0000007	pituitary	naive	302	majiq	32913098	bulk
+QTS000015	QTD000989	GTEx_v10	prostate	UBERON_0002367	prostate	naive	273	majiq	32913098	bulk
+QTS000015	QTD000990	GTEx_v10	skin_not_sun_exposed	UBERON_0036149	skin (suprapubic)	naive	636	majiq	32913098	bulk
+QTS000015	QTD000991	GTEx_v10	skin_sun_exposed	UBERON_0002097	skin	naive	728	majiq	32913098	bulk
+QTS000015	QTD000992	GTEx_v10	small_intestine	UBERON_0001211	small intestine	naive	204	majiq	32913098	bulk
+QTS000015	QTD000993	GTEx_v10	spleen	UBERON_0002106	spleen	naive	274	majiq	32913098	bulk
+QTS000015	QTD000994	GTEx_v10	stomach	UBERON_0000945	stomach	naive	398	majiq	32913098	bulk
+QTS000015	QTD000995	GTEx_v10	testis	UBERON_0000473	testis	naive	406	majiq	32913098	bulk
+QTS000015	QTD000996	GTEx_v10	thyroid	UBERON_0002046	thyroid	naive	669	majiq	32913098	bulk
+QTS000015	QTD000997	GTEx_v10	uterus	UBERON_0000995	uterus	naive	148	majiq	32913098	bulk
+QTS000015	QTD000998	GTEx_v10	vagina	UBERON_0000996	vagina	naive	167	majiq	32913098	bulk
+QTS000015	QTD000999	GTEx_v10	blood	UBERON_0000178	blood	naive	791	majiq	32913098	bulk
 QTS000016	QTD000361	HipSci	iPSC	EFO_0004905	iPSC	naive	322	ge	28489815	bulk
 QTS000016	QTD000362	HipSci	iPSC	EFO_0004905	iPSC	naive	322	exon	28489815	bulk
 QTS000016	QTD000363	HipSci	iPSC	EFO_0004905	iPSC	naive	322	tx	28489815	bulk
